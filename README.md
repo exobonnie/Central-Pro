@@ -11,22 +11,23 @@ actualiza solo desde su botón **Buscar actualizaciones**.
 
 Funcionan en Windows 10 y 11 de 64 bits (Sonido Pro solo está probado en Windows 11).
 
-Focus Pro y Sonido Pro se abren sin clave por ahora.
+**Son programas privados: al abrirlos piden una clave de licencia y sin ella no funcionan.** La clave te la da quien te
+entregó el programa.
 
-## Mantenimiento Pro
+## Cómo se abren
 
-**Programa privado: al abrirlo pide una clave de licencia y sin ella no funciona.**
-La clave te la da quien te entregó el programa.
+1. Descarga el programa y ábrelo con doble clic. Mantenimiento Pro y Focus Pro piden permiso de administrador al abrirse;
+   Sonido Pro, al tomar el adaptador Bluetooth.
+2. Escribe tu clave de licencia y pulsa **Entrar**. Solo hace falta la primera vez.
 
-1. Descarga `MantenimientoPro.exe`.
-2. Ábrelo con doble clic y acepta el permiso de administrador.
-3. Escribe tu clave de licencia y pulsa **Entrar**.
+La misma clave sirve para los tres, si tu licencia los incluye.
 
 ## Licencias
 
 - Cada licencia tiene fecha de caducidad. Si la tuya caducó, el programa te lo dice al entrar.
 - Cuando te la renuevan, la misma clave vuelve a funcionar en unos minutos, sin descargar otra versión.
 - Una licencia nueva o recién renovada necesita internet la primera vez.
+- Si te añaden un programa, no hace falta otra clave: la que tienes ya lo abre.
 
 ## Qué hay en este repositorio
 
