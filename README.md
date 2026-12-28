@@ -1,35 +1,34 @@
-# Mantenimiento Pro — descargas
+# Central Pro — descargas
+
+Los programas de la serie Pro para Windows, en un solo sitio. Cada uno es un `.exe` que no necesita nada más, y se
+actualiza solo desde su botón **Buscar actualizaciones**.
+
+| Programa | Qué hace | Descarga |
+|---|---|---|
+| **Mantenimiento Pro** | Optimizar, limpiar y reparar Windows, drivers, USB y discos | [`MantenimientoPro.exe`](https://github.com/exobonnie/Central-Pro/releases/latest) |
+| **Focus Pro** | Que los juegos vayan más parejos | [`focus-pro.exe`](https://github.com/exobonnie/Central-Pro/releases?q=%22Focus+Pro%22) |
+| **Sonido Pro** | La música del PC por Bluetooth con el mejor códec (LDAC, aptX…), reproductor y ecualizador | [`sonido-pro.exe`](https://github.com/exobonnie/Central-Pro/releases?q=%22Sonido+Pro%22) |
+
+Funcionan en Windows 10 y 11 de 64 bits (Sonido Pro solo está probado en Windows 11).
+
+Focus Pro y Sonido Pro se abren sin clave por ahora.
+
+## Mantenimiento Pro
 
 **Programa privado: al abrirlo pide una clave de licencia y sin ella no funciona.**
 La clave te la da quien te entregó el programa.
 
-Descarga la última versión de `MantenimientoPro.exe` aquí:
-https://github.com/exobonnie/Mantenimiento-Pro-releases/releases/latest
-
-## Cómo se usa
-
-1. Descarga `MantenimientoPro.exe`. No hace falta nada más: el programa va
-   completo dentro.
+1. Descarga `MantenimientoPro.exe`.
 2. Ábrelo con doble clic y acepta el permiso de administrador.
 3. Escribe tu clave de licencia y pulsa **Entrar**.
 
-Funciona en Windows 10 y 11 de 64 bits.
-
 ## Licencias
 
-- Cada licencia tiene fecha de caducidad. Si la tuya caducó, el programa te
-  lo dice al entrar.
-- Cuando te la renuevan, la misma clave vuelve a funcionar en unos minutos,
-  sin descargar otra versión.
+- Cada licencia tiene fecha de caducidad. Si la tuya caducó, el programa te lo dice al entrar.
+- Cuando te la renuevan, la misma clave vuelve a funcionar en unos minutos, sin descargar otra versión.
 - Una licencia nueva o recién renovada necesita internet la primera vez.
-
-## Actualizar
-
-Pulsa **Buscar actualizaciones** en el programa, o descarga de nuevo
-`MantenimientoPro.exe` desde aquí.
 
 ## Qué hay en este repositorio
 
-Solo el programa para descargar y `licencias.dat`, la lista con la que
-comprueba las claves (no contiene ninguna clave). El código fuente está en un
-repositorio privado.
+Solo los programas para descargar y `licencias.dat`, la lista con la que se comprueban las claves (no contiene ninguna
+clave). El código fuente está en repositorios privados.
