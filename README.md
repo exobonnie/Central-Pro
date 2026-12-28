@@ -1,13 +1,13 @@
 # Central Pro — descargas
 
-Los programas de la serie Pro para Windows, en un solo sitio. Cada uno es un `.exe` que no necesita nada más, y se
-actualiza solo desde su botón **Buscar actualizaciones**.
+Los programas de la serie Pro para Windows, en un solo sitio. Cada uno es un `.exe` que no necesita nada más. Al
+abrirlo te avisa si hay una versión nueva, te cuenta lo que trae y la instala con un botón.
 
 | Programa | Qué hace | Descarga |
 |---|---|---|
 | **Mantenimiento Pro** | Optimizar, limpiar y reparar Windows, drivers, USB y discos | [`MantenimientoPro.exe`](https://github.com/exobonnie/Central-Pro/releases/latest) |
 | **Focus Pro** | Que los juegos vayan más parejos | [`focus-pro.exe`](https://github.com/exobonnie/Central-Pro/releases?q=%22Focus+Pro%22) |
-| **Sonido Pro** | La música del PC por Bluetooth con el mejor códec (LDAC, aptX…), reproductor y ecualizador | [`sonido-pro.exe`](https://github.com/exobonnie/Central-Pro/releases?q=%22Sonido+Pro%22) |
+| **Sonido Pro** | La música del PC por Bluetooth con el mejor códec (LDAC, aptX…), reproductor, ecualizador y el teléfono como mando | [`sonido-pro.exe`](https://github.com/exobonnie/Central-Pro/releases?q=%22Sonido+Pro%22) |
 
 Funcionan en Windows 10 y 11 de 64 bits (Sonido Pro solo está probado en Windows 11).
 
